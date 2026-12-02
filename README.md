@@ -138,7 +138,7 @@ A persistência é realizada por meio de repositórios, utilizando operações e
 
 O diagrama representa as principais classes do sistema, seus atributos e os relacionamentos entre as entidades.
 
-![Diagrama de classes](docs/diagrama-classes.png)
+![Diagrama de classes](docs/diagrama-classes.drawio.png)
 
 ## 10. Como executar o projeto
 
